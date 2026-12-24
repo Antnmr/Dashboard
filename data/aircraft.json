@@ -1,11 +1,9 @@
 {"ac":[
-{"hex":"471f69","type":"adsb_icao","flight":"WMT499  ","r":"HA-LXH","t":"A321","alt_baro":36000,"alt_geom":35850,"gs":440.4,"ias":256,"tas":448,"mach":0.776,"wd":334,"ws":16,"oat":-54,"tat":-27,"track":36.51,"track_rate":0.03,"roll":0.18,"mag_heading":30.06,"true_heading":34.71,"baro_rate":-64,"geom_rate":-64,"squawk":"6567","emergency":"none","category":"A3","nav_qnh":1012.8,"nav_altitude_mcp":36000,"lat":39.555297,"lon":17.986877,"nic":8,"rc":186,"seen_pos":0.008,"version":2,"nic_baro":1,"nac_p":8,"nac_v":1,"sil":3,"sil_type":"perhour","gva":1,"sda":3,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":36410,"seen":0.0,"rssi":-16.6,"dst":38.151,"dir":193.0},
-{"hex":"04014d","type":"adsb_icao","flight":"ETH735  ","r":"ET-AVD","t":"A359","alt_baro":37000,"alt_geom":36775,"gs":510.0,"ias":276,"tas":490,"mach":0.844,"wd":305,"ws":22,"oat":-51,"tat":-20,"track":146.43,"track_rate":0.00,"roll":0.18,"mag_heading":142.56,"true_heading":147.37,"baro_rate":-64,"geom_rate":-64,"squawk":"7563","emergency":"none","category":"A5","nav_qnh":1013.6,"nav_altitude_mcp":36992,"nav_heading":142.73,"lat":40.245713,"lon":18.632001,"nic":8,"rc":186,"seen_pos":0.008,"version":2,"nic_baro":1,"nac_p":9,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":120071,"seen":0.0,"rssi":-15.9,"dst":21.482,"dir":78.3},
-{"hex":"040141","type":"adsb_icao","flight":"ETH751  ","r":"ET-AUP","t":"B789","alt_baro":35000,"alt_geom":34750,"gs":505.4,"ias":290,"tas":492,"mach":0.848,"wd":356,"ws":16,"oat":-51,"tat":-20,"track":141.59,"track_rate":0.03,"roll":0.18,"mag_heading":135.70,"true_heading":140.52,"baro_rate":0,"geom_rate":-64,"squawk":"0117","emergency":"none","category":"A5","nav_qnh":1012.8,"nav_altitude_mcp":35008,"nav_modes":["autopilot","vnav","lnav","tcas"],"lat":39.886097,"lon":18.997681,"nic":8,"rc":186,"seen_pos":0.008,"version":2,"nic_baro":1,"nac_p":9,"nac_v":1,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":125061,"seen":0.0,"rssi":-7.0,"dst":41.641,"dir":114.2}
+{"hex":"4d2490","type":"adsb_icao","flight":"WMT5727 ","r":"9H-WDJ","t":"A21N","alt_baro":37950,"alt_geom":37875,"gs":432.1,"ias":245,"tas":448,"mach":0.776,"wd":325,"ws":19,"oat":-54,"tat":-27,"track":291.16,"track_rate":-0.03,"roll":0.18,"mag_heading":287.75,"true_heading":292.52,"baro_rate":64,"geom_rate":32,"squawk":"5511","emergency":"none","category":"A3","nav_qnh":1012.8,"nav_altitude_mcp":38016,"lat":40.080963,"lon":18.429016,"nic":8,"rc":186,"seen_pos":0.280,"version":2,"nic_baro":1,"nac_p":9,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":3,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":34505,"seen":0.2,"rssi":-17.5,"dst":13.033,"dir":115.3}
 ]
 ,"msg": "No error"
-,"now": 1798152073000
-,"total": 3
-,"ctime": 1798152073000
+,"now": 1798154586000
+,"total": 1
+,"ctime": 1798154586000
 ,"ptime": 0
 }
