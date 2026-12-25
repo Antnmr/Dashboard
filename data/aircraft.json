@@ -1,10 +1,11 @@
 {"ac":[
-{"hex":"4d24ae","type":"adsb_icao","flight":"WMT4HA  ","r":"9H-WDQ","t":"A21N","alt_baro":36300,"alt_geom":36150,"gs":418.3,"ias":249,"tas":446,"mach":0.760,"wd":353,"ws":34,"oat":-46,"tat":-20,"track":30.61,"track_rate":0.00,"roll":0.00,"mag_heading":23.20,"true_heading":27.95,"baro_rate":-832,"geom_rate":-864,"squawk":"1274","emergency":"none","category":"A3","nav_qnh":1012.8,"nav_altitude_mcp":19008,"lat":40.072174,"lon":18.300354,"nic":8,"rc":186,"seen_pos":0.079,"version":2,"nic_baro":1,"nac_p":9,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":3,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":29120,"seen":0.1,"rssi":-10.4,"dst":8.487,"dir":136.0},
-{"hex":"4bcda4","type":"adsb_icao","flight":"SXS6WD  ","r":"TC-SMD","t":"B38M","alt_baro":39000,"alt_geom":38900,"gs":456.1,"ias":243,"tas":460,"mach":0.788,"wd":11,"ws":32,"oat":-49,"tat":-21,"track":95.54,"track_rate":0.00,"roll":0.00,"mag_heading":86.66,"true_heading":91.59,"baro_rate":0,"geom_rate":0,"squawk":"1252","emergency":"none","category":"A3","nav_qnh":1013.6,"nav_altitude_mcp":39008,"nav_altitude_fms":39008,"nav_heading":85.78,"lat":40.620272,"lon":19.204476,"nic":8,"rc":186,"seen_pos":0.029,"version":2,"nic_baro":1,"nac_p":11,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":47588,"seen":0.0,"rssi":-14.1,"dst":54.207,"dir":60.1}
+{"hex":"4cad5b","type":"adsb_icao","flight":"ITY1625 ","r":"EI-HHS","t":"BCS3","alt_baro":3325,"alt_geom":3525,"gs":237.8,"ias":236,"mach":0.380,"track":102.63,"mag_heading":93.69,"true_heading":98.45,"baro_rate":-832,"geom_rate":-832,"squawk":"1000","category":"A3","nav_qnh":1015.2,"nav_altitude_mcp":2496,"nav_altitude_fms":3008,"nav_heading":93.52,"lat":40.846190,"lon":17.606964,"nic":8,"rc":186,"seen_pos":0.029,"version":2,"nic_baro":1,"nac_p":11,"nac_v":1,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":56404,"seen":0.0,"rssi":-5.8,"dst":47.904,"dir":327.6},
+{"hex":"4ca81d","type":"mlat","flight":"ITY722  ","r":"EI-DTM","t":"A320","alt_baro":34975,"gs":464.0,"ias":253,"tas":442,"mach":0.748,"wd":345,"ws":39,"oat":-43,"tat":-17,"track":111.97,"track_rate":0.00,"roll":0.00,"mag_heading":103.36,"true_heading":107.96,"baro_rate":128,"geom_rate":-64,"squawk":"3735","nav_qnh":1013.3,"nav_altitude_mcp":35008,"lat":39.403553,"lon":17.708888,"nic":0,"rc":0,"seen_pos":3.218,"alert":0,"spi":0,"mlat":["lat","lon","nic","rc"],"tisb":[],"messages":47767,"seen":0.2,"rssi":-14.6,"dst":50.981,"dir":204.9},
+{"hex":"4d248e","type":"adsb_icao","flight":"WMT4PB  ","r":"9H-WDH","t":"A21N","alt_baro":37975,"alt_geom":37825,"gs":428.9,"ias":241,"tas":448,"mach":0.764,"wd":7,"ws":32,"oat":-47,"tat":-20,"track":312.54,"track_rate":-0.09,"roll":-0.35,"mag_heading":310.96,"true_heading":315.84,"baro_rate":0,"geom_rate":0,"squawk":"5521","emergency":"none","category":"A3","nav_qnh":1012.8,"nav_altitude_mcp":38016,"lat":40.132405,"lon":19.305288,"nic":8,"rc":186,"seen_pos":0.159,"version":2,"nic_baro":1,"nac_p":9,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":3,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":33618,"seen":0.0,"rssi":-15.8,"dst":51.951,"dir":92.4}
 ]
 ,"msg": "No error"
-,"now": 1798233018000
-,"total": 2
-,"ctime": 1798233018000
+,"now": 1798235183500
+,"total": 3
+,"ctime": 1798235183500
 ,"ptime": 0
 }
