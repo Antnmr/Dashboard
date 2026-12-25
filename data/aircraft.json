@@ -1,9 +1,11 @@
 {"ac":[
-{"hex":"4d2427","type":"adsb_icao","flight":"WMT7JW  ","r":"9H-WAS","t":"A21N","alt_baro":32975,"alt_geom":32800,"gs":469.8,"ias":267,"tas":440,"mach":0.756,"wd":358,"ws":48,"oat":-50,"tat":-25,"track":129.21,"track_rate":0.00,"roll":-0.18,"mag_heading":119.88,"true_heading":124.53,"baro_rate":0,"geom_rate":0,"squawk":"0445","emergency":"none","category":"A3","nav_qnh":1012.8,"nav_altitude_mcp":32992,"lat":40.403870,"lon":17.271301,"nic":8,"rc":186,"seen_pos":0.332,"version":2,"nic_baro":1,"nac_p":9,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":3,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":70635,"seen":0.2,"rssi":-11.7,"dst":43.416,"dir":288.8}
+{"hex":"4d2100","type":"adsb_icao","flight":"WMT7LK  ","r":"9H-WMS","t":"A21N","alt_baro":33050,"alt_geom":32875,"gs":442.2,"ias":274,"tas":452,"mach":0.776,"wd":11,"ws":51,"oat":-50,"tat":-23,"track":94.15,"track_rate":0.00,"roll":-0.35,"mag_heading":83.14,"true_heading":87.84,"baro_rate":0,"geom_rate":-32,"squawk":"4315","emergency":"none","category":"A3","nav_qnh":1012.8,"nav_altitude_mcp":32992,"lat":40.732269,"lon":17.375305,"nic":8,"rc":186,"seen_pos":0.015,"version":2,"nic_baro":1,"nac_p":9,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":3,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":34999,"seen":0.0,"rssi":-10.5,"dst":49.447,"dir":312.9},
+{"hex":"4d22a0","type":"adsb_icao","flight":"AIZ992  ","r":"9H-HFA","t":"A333","alt_baro":38975,"alt_geom":38950,"gs":493.7,"ias":248,"tas":462,"mach":0.800,"wd":355,"ws":39,"oat":-54,"tat":-25,"track":140.51,"track_rate":0.09,"roll":0.35,"mag_heading":133.07,"true_heading":137.77,"baro_rate":128,"geom_rate":160,"squawk":"2266","emergency":"none","category":"A5","nav_qnh":1012.8,"nav_altitude_mcp":39008,"lat":40.765143,"lon":17.449410,"nic":8,"rc":186,"seen_pos":0.372,"version":2,"nic_baro":1,"nac_p":9,"nac_v":1,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":189073,"seen":0.1,"rssi":-13.9,"dst":48.446,"dir":317.3},
+{"hex":"4bb323","type":"adsb_icao","flight":"THY5ZC  ","r":"TC-LYC","t":"B39M","alt_baro":36000,"alt_geom":35875,"gs":454.4,"ias":257,"tas":452,"mach":0.776,"wd":8,"ws":60,"oat":-50,"tat":-23,"track":272.40,"track_rate":0.00,"roll":0.00,"mag_heading":275.45,"true_heading":280.20,"baro_rate":-64,"geom_rate":-64,"squawk":"2320","emergency":"none","category":"A3","nav_qnh":1013.6,"nav_altitude_mcp":36000,"nav_altitude_fms":36000,"nav_heading":274.22,"lat":40.925171,"lon":17.622620,"nic":8,"rc":186,"seen_pos":0.632,"version":2,"nic_baro":1,"nac_p":10,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":49108,"seen":0.6,"rssi":-16.0,"dst":51.614,"dir":331.1}
 ]
 ,"msg": "No error"
-,"now": 1798176560500
-,"total": 1
-,"ctime": 1798176560500
+,"now": 1798179820001
+,"total": 3
+,"ctime": 1798179820001
 ,"ptime": 0
 }
