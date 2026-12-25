@@ -1,9 +1,9 @@
 {"ac":[
-{"hex":"8966ce","type":"adsb_icao","flight":"ETD5H3  ","r":"A6-XWG","t":"A35K","alt_baro":36000,"alt_geom":35725,"gs":475.6,"ias":285,"tas":494,"mach":0.852,"wd":341,"ws":43,"oat":-52,"tat":-20,"track":274.70,"track_rate":0.00,"roll":0.00,"mag_heading":274.39,"true_heading":279.26,"baro_rate":0,"geom_rate":-32,"squawk":"3702","emergency":"none","category":"A5","nav_qnh":1013.6,"nav_altitude_mcp":36000,"nav_heading":274.22,"lat":40.649693,"lon":18.689742,"nic":8,"rc":186,"seen_pos":0.211,"version":2,"nic_baro":1,"nac_p":10,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":33501,"seen":0.0,"rssi":-14.7,"dst":37.084,"dir":39.5}
+{"hex":"4521a8","type":"mlat","flight":"GPX802  ","r":"LZ-LAM","t":"A320","alt_baro":34025,"gs":420.0,"ias":266,"tas":448,"mach":0.768,"wd":10,"ws":65,"oat":-49,"tat":-23,"track":301.46,"track_rate":-0.03,"roll":-0.53,"mag_heading":304.45,"true_heading":309.24,"baro_rate":0,"geom_rate":-96,"squawk":"5207","nav_qnh":1013.3,"nav_altitude_mcp":34000,"lat":40.286505,"lon":18.367641,"nic":0,"rc":0,"seen_pos":44.416,"alert":0,"spi":0,"mlat":["lat","lon","nic","rc"],"tisb":[],"messages":22491,"seen":0.3,"rssi":-26.5,"dst":11.216,"dir":52.9}
 ]
 ,"msg": "No error"
-,"now": 1798169648500
+,"now": 1798173120500
 ,"total": 1
-,"ctime": 1798169648500
+,"ctime": 1798173120500
 ,"ptime": 0
 }
