@@ -1,9 +1,9 @@
 {"ac":[
-{"hex":"4521a8","type":"mlat","flight":"GPX802  ","r":"LZ-LAM","t":"A320","alt_baro":34025,"gs":420.0,"ias":266,"tas":448,"mach":0.768,"wd":10,"ws":65,"oat":-49,"tat":-23,"track":301.46,"track_rate":-0.03,"roll":-0.53,"mag_heading":304.45,"true_heading":309.24,"baro_rate":0,"geom_rate":-96,"squawk":"5207","nav_qnh":1013.3,"nav_altitude_mcp":34000,"lat":40.286505,"lon":18.367641,"nic":0,"rc":0,"seen_pos":44.416,"alert":0,"spi":0,"mlat":["lat","lon","nic","rc"],"tisb":[],"messages":22491,"seen":0.3,"rssi":-26.5,"dst":11.216,"dir":52.9}
+{"hex":"4d2427","type":"adsb_icao","flight":"WMT7JW  ","r":"9H-WAS","t":"A21N","alt_baro":32975,"alt_geom":32800,"gs":469.8,"ias":267,"tas":440,"mach":0.756,"wd":358,"ws":48,"oat":-50,"tat":-25,"track":129.21,"track_rate":0.00,"roll":-0.18,"mag_heading":119.88,"true_heading":124.53,"baro_rate":0,"geom_rate":0,"squawk":"0445","emergency":"none","category":"A3","nav_qnh":1012.8,"nav_altitude_mcp":32992,"lat":40.403870,"lon":17.271301,"nic":8,"rc":186,"seen_pos":0.332,"version":2,"nic_baro":1,"nac_p":9,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":3,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":70635,"seen":0.2,"rssi":-11.7,"dst":43.416,"dir":288.8}
 ]
 ,"msg": "No error"
-,"now": 1798173120500
+,"now": 1798176560500
 ,"total": 1
-,"ctime": 1798173120500
+,"ctime": 1798176560500
 ,"ptime": 0
 }
