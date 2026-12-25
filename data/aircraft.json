@@ -1,9 +1,9 @@
 {"ac":[
-{"hex":"4bcda4","type":"adsb_icao","flight":"SXS7PZ  ","r":"TC-SMD","t":"B38M","alt_baro":40000,"alt_geom":39925,"gs":442.1,"ias":239,"tas":462,"mach":0.792,"wd":353,"ws":40,"oat":-49,"tat":-21,"track":290.53,"track_rate":0.03,"roll":0.35,"mag_heading":290.04,"true_heading":294.89,"baro_rate":0,"geom_rate":-32,"squawk":"2332","emergency":"none","category":"A3","nav_qnh":1013.6,"nav_altitude_mcp":40000,"nav_altitude_fms":40000,"nav_heading":286.17,"lat":39.959427,"lon":19.179077,"nic":8,"rc":186,"seen_pos":0.047,"version":2,"nic_baro":1,"nac_p":10,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":35510,"seen":0.0,"rssi":-18.4,"dst":47.938,"dir":105.2}
+{"hex":"3c7a4c","type":"adsb_icao","flight":"CFG314  ","r":"D-ANRL","t":"A339","alt_baro":34950,"alt_geom":34775,"gs":528.6,"ias":280,"tas":480,"mach":0.820,"wd":3,"ws":59,"oat":-47,"tat":-17,"track":150.04,"track_rate":0.00,"roll":0.00,"mag_heading":141.33,"true_heading":146.15,"baro_rate":384,"geom_rate":384,"squawk":"0134","emergency":"none","category":"A5","nav_qnh":1012.8,"nav_altitude_mcp":35008,"lat":40.925515,"lon":18.173447,"nic":8,"rc":186,"seen_pos":0.345,"version":2,"nic_baro":1,"nac_p":11,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":3,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":89064,"seen":0.0,"rssi":-10.8,"dst":45.172,"dir":0.1}
 ]
 ,"msg": "No error"
-,"now": 1798220539500
+,"now": 1798222910001
 ,"total": 1
-,"ctime": 1798220539500
+,"ctime": 1798222910001
 ,"ptime": 0
 }
