@@ -1,10 +1,8 @@
 {"ac":[
-{"hex":"020124","type":"adsb_icao","flight":"MAC438  ","r":"CN-NMJ","t":"A320","alt_baro":33975,"alt_geom":34125,"gs":411.9,"ias":266,"tas":438,"mach":0.768,"wd":277,"ws":26,"oat":-59,"tat":-34,"track":273.76,"track_rate":0.03,"roll":0.00,"mag_heading":269.30,"true_heading":273.98,"baro_rate":0,"geom_rate":-32,"squawk":"2320","emergency":"none","category":"A3","nav_qnh":1012.8,"nav_altitude_mcp":34016,"lat":40.697250,"lon":17.272583,"nic":8,"rc":186,"seen_pos":0.237,"version":2,"nic_baro":1,"nac_p":9,"nac_v":1,"sil":3,"sil_type":"perhour","gva":2,"sda":3,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":51190,"seen":0.2,"rssi":-16.6,"dst":51.682,"dir":307.7},
-{"hex":"a6aab5","type":"adsb_icao","flight":"DAL271  ","r":"N529DN","t":"A359","alt_baro":36000,"alt_geom":36000,"gs":462.2,"ias":286,"tas":488,"mach":0.856,"wd":284,"ws":26,"oat":-59,"tat":-28,"track":277.71,"track_rate":0.00,"roll":0.00,"mag_heading":273.16,"true_heading":278.04,"baro_rate":0,"geom_rate":0,"squawk":"4130","emergency":"none","category":"A5","nav_qnh":1013.6,"nav_altitude_mcp":36000,"nav_heading":272.81,"lat":40.923203,"lon":18.513367,"nic":8,"rc":186,"seen_pos":0.191,"version":2,"nic_baro":1,"nac_p":11,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":74814,"seen":0.0,"rssi":-16.7,"dst":47.638,"dir":19.0}
 ]
 ,"msg": "No error"
-,"now": 1798413199501
-,"total": 2
-,"ctime": 1798413199501
+,"now": 1798415248001
+,"total": 0
+,"ctime": 1798415248001
 ,"ptime": 0
 }
