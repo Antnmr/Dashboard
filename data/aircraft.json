@@ -1,8 +1,9 @@
 {"ac":[
+{"hex":"4ca900","type":"adsb_icao","flight":"ITY717  ","r":"EI-EID","t":"A320","alt_baro":38025,"alt_geom":38000,"gs":438.3,"ias":244,"tas":448,"mach":0.772,"wd":14,"ws":51,"oat":-51,"tat":-25,"track":291.41,"track_rate":-0.03,"roll":-0.35,"mag_heading":293.03,"true_heading":297.87,"baro_rate":-64,"geom_rate":-64,"squawk":"2070","emergency":"none","category":"A3","nav_qnh":1013.6,"nav_altitude_mcp":38016,"lat":39.869571,"lon":19.177979,"nic":8,"rc":186,"seen_pos":0.000,"version":2,"nic_baro":1,"nac_p":9,"nac_v":1,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":30707,"seen":0.0,"rssi":-21.2,"dst":49.703,"dir":111.2}
 ]
 ,"msg": "No error"
-,"now": 1798344556500
-,"total": 0
-,"ctime": 1798344556500
+,"now": 1798347483001
+,"total": 1
+,"ctime": 1798347483001
 ,"ptime": 0
 }
