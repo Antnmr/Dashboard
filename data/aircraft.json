@@ -1,9 +1,8 @@
 {"ac":[
-{"hex":"716ffb","type":"adsb_icao","flight":"SVA131  ","r":"HZ-ASBE","t":"A21N","alt_baro":34000,"alt_geom":33950,"gs":426.7,"ias":271,"tas":450,"mach":0.784,"wd":27,"ws":67,"oat":-56,"tat":-30,"track":312.82,"track_rate":0.03,"roll":0.18,"mag_heading":316.23,"true_heading":321.11,"baro_rate":-64,"geom_rate":0,"squawk":"7734","emergency":"none","category":"A3","nav_qnh":1013.6,"nav_altitude_mcp":34016,"nav_heading":0.00,"lat":40.052261,"lon":19.272583,"nic":8,"rc":186,"seen_pos":0.160,"version":2,"nic_baro":1,"nac_p":11,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":29275,"seen":1.0,"rssi":-15.0,"dst":50.951,"dir":97.9}
 ]
 ,"msg": "No error"
-,"now": 1798338155000
-,"total": 1
-,"ctime": 1798338155000
+,"now": 1798341280001
+,"total": 0
+,"ctime": 1798341280001
 ,"ptime": 0
 }
