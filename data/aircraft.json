@@ -1,11 +1,9 @@
 {"ac":[
-{"hex":"040242","type":"adsb_icao","flight":"ETH500  ","r":"ET-BAY","t":"A35K","alt_baro":40000,"alt_geom":40100,"gs":480.1,"ias":259,"tas":486,"mach":0.848,"wd":26,"ws":55,"oat":-57,"tat":-26,"track":298.49,"track_rate":0.00,"roll":-0.18,"mag_heading":300.41,"true_heading":305.01,"baro_rate":0,"geom_rate":0,"squawk":"2043","emergency":"none","category":"A5","nav_qnh":1013.6,"nav_altitude_mcp":40000,"nav_heading":300.23,"lat":40.017746,"lon":17.191467,"nic":8,"rc":186,"seen_pos":0.015,"version":2,"nic_baro":1,"nac_p":11,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":29687,"seen":0.0,"rssi":-11.9,"dst":45.905,"dir":258.5},
-{"hex":"738073","type":"adsb_icao","flight":"ELY027  ","r":"4X-ECC","t":"B772","alt_baro":32000,"alt_geom":32050,"gs":495.0,"ias":299,"tas":476,"mach":0.824,"wd":32,"ws":81,"oat":-53,"tat":-24,"track":283.67,"roll":-0.18,"mag_heading":288.28,"true_heading":292.93,"baro_rate":0,"geom_rate":-32,"squawk":"3723","emergency":"none","category":"A5","nav_qnh":1012.8,"nav_altitude_mcp":32000,"nav_heading":288.28,"lat":39.471588,"lon":17.969155,"nic":8,"rc":186,"seen_pos":0.015,"version":2,"nic_baro":1,"nac_p":11,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":24291,"seen":0.0,"rssi":-20.2,"dst":43.240,"dir":192.6},
-{"hex":"040203","type":"adsb_icao","flight":"ETH552  ","r":"ET-AYM","t":"A359","alt_baro":40000,"alt_geom":39825,"gs":479.4,"ias":258,"tas":488,"mach":0.848,"wd":22,"ws":49,"oat":-55,"tat":-24,"track":299.08,"track_rate":0.03,"roll":0.00,"mag_heading":300.06,"true_heading":304.76,"baro_rate":0,"geom_rate":0,"squawk":"5526","emergency":"none","category":"A5","nav_qnh":1013.6,"nav_altitude_mcp":40000,"nav_heading":300.23,"lat":39.631577,"lon":18.269428,"nic":0,"rc":0,"seen_pos":0.289,"version":2,"nic_baro":1,"nac_p":0,"nac_v":0,"sil":0,"sil_type":"perhour","gva":0,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":22532,"seen":0.3,"rssi":-12.4,"dst":32.910,"dir":172.1}
+{"hex":"716ffb","type":"adsb_icao","flight":"SVA131  ","r":"HZ-ASBE","t":"A21N","alt_baro":34000,"alt_geom":33950,"gs":426.7,"ias":271,"tas":450,"mach":0.784,"wd":27,"ws":67,"oat":-56,"tat":-30,"track":312.82,"track_rate":0.03,"roll":0.18,"mag_heading":316.23,"true_heading":321.11,"baro_rate":-64,"geom_rate":0,"squawk":"7734","emergency":"none","category":"A3","nav_qnh":1013.6,"nav_altitude_mcp":34016,"nav_heading":0.00,"lat":40.052261,"lon":19.272583,"nic":8,"rc":186,"seen_pos":0.160,"version":2,"nic_baro":1,"nac_p":11,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":29275,"seen":1.0,"rssi":-15.0,"dst":50.951,"dir":97.9}
 ]
 ,"msg": "No error"
-,"now": 1798335361500
-,"total": 3
-,"ctime": 1798335361500
+,"now": 1798338155000
+,"total": 1
+,"ctime": 1798338155000
 ,"ptime": 0
 }
