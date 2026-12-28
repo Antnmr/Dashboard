@@ -1,8 +1,12 @@
 {"ac":[
+{"hex":"717cce","type":"adsb_icao","flight":"KNE961  ","r":"HZ-NS49","t":"A20N","alt_baro":34050,"alt_geom":34275,"gs":411.3,"ias":271,"tas":454,"mach":0.780,"wd":22,"ws":81,"oat":-50,"tat":-23,"track":319.34,"track_rate":0.00,"roll":0.18,"mag_heading":323.79,"true_heading":328.51,"baro_rate":0,"geom_rate":0,"squawk":"2030","emergency":"none","category":"A3","nav_qnh":1012.8,"nav_altitude_mcp":34016,"lat":40.366656,"lon":17.819262,"nic":8,"rc":186,"seen_pos":0.033,"version":2,"nic_baro":1,"nac_p":9,"nac_v":1,"sil":3,"sil_type":"perhour","gva":2,"sda":3,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":28635,"seen":0.0,"rssi":-8.6,"dst":19.851,"dir":305.7},
+{"hex":"4cac36","type":"adsb_icao","flight":"NOS1374 ","r":"EI-RZD","t":"B38M","alt_baro":35000,"alt_geom":35175,"gs":480.8,"ias":272,"tas":462,"mach":0.800,"wd":21,"ws":53,"oat":-54,"tat":-25,"track":135.17,"track_rate":0.00,"roll":0.35,"mag_heading":124.45,"true_heading":129.18,"baro_rate":0,"geom_rate":0,"squawk":"0450","emergency":"none","category":"A3","nav_qnh":1013.6,"nav_altitude_mcp":35008,"nav_altitude_fms":35008,"nav_heading":123.75,"lat":39.903168,"lon":18.221004,"nic":8,"rc":186,"seen_pos":0.348,"version":2,"nic_baro":1,"nac_p":11,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":83897,"seen":0.1,"rssi":-18.1,"dst":16.434,"dir":172.1},
+{"hex":"4bab22","type":"adsb_icao","flight":"THY9ZE  ","r":"TC-JYB","t":"B739","alt_baro":36225,"alt_geom":36450,"gs":473.4,"ias":256,"tas":448,"mach":0.776,"wd":25,"ws":100,"oat":-54,"tat":-27,"track":274.48,"track_rate":0.00,"roll":-0.18,"mag_heading":281.60,"true_heading":286.47,"baro_rate":-960,"geom_rate":-992,"squawk":"2337","emergency":"none","category":"A3","nav_qnh":1013.6,"nav_altitude_mcp":30016,"nav_altitude_fms":36000,"nav_heading":281.95,"lat":40.953827,"lon":18.480286,"nic":8,"rc":186,"seen_pos":0.251,"version":2,"nic_baro":1,"nac_p":9,"nac_v":1,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":62401,"seen":0.0,"rssi":-9.7,"dst":48.928,"dir":16.6},
+{"hex":"02a192","type":"adsb_icao","flight":"TAR217  ","r":"TS-IMS","t":"A320","alt_baro":36000,"alt_geom":36150,"gs":486.3,"ias":255,"tas":444,"mach":0.772,"wd":18,"ws":87,"oat":-55,"tat":-29,"track":254.25,"track_rate":0.00,"roll":0.18,"mag_heading":258.75,"true_heading":263.61,"baro_rate":0,"geom_rate":0,"squawk":"2326","emergency":"none","category":"A3","nav_qnh":1012.8,"nav_altitude_mcp":36000,"lat":40.517578,"lon":18.752726,"nic":8,"rc":186,"seen_pos":0.308,"version":2,"nic_baro":1,"nac_p":9,"nac_v":1,"sil":3,"sil_type":"perhour","gva":2,"sda":3,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":41769,"seen":0.2,"rssi":-14.7,"dst":33.608,"dir":52.0}
 ]
 ,"msg": "No error"
-,"now": 1798436481001
-,"total": 0
-,"ctime": 1798436481001
+,"now": 1798439992002
+,"total": 4
+,"ctime": 1798439992002
 ,"ptime": 0
 }
