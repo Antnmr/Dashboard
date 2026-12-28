@@ -1,9 +1,8 @@
 {"ac":[
-{"hex":"060030","type":"adsb_icao","flight":"MAU14   ","r":"3B-NBQ","t":"A359","alt_baro":40000,"alt_geom":40475,"gs":452.0,"ias":260,"tas":486,"mach":0.852,"wd":18,"ws":69,"oat":-59,"tat":-28,"track":313.30,"track_rate":0.00,"roll":0.35,"mag_heading":316.05,"true_heading":320.71,"baro_rate":0,"geom_rate":0,"squawk":"5534","emergency":"none","category":"A5","nav_qnh":1013.6,"nav_altitude_mcp":40000,"nav_heading":315.70,"lat":40.668035,"lon":17.160894,"nic":0,"rc":0,"seen_pos":0.239,"version":2,"nic_baro":1,"nac_p":0,"nac_v":0,"sil":0,"sil_type":"perhour","gva":0,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":33529,"seen":0.2,"rssi":-21.2,"dst":54.847,"dir":303.0}
 ]
 ,"msg": "No error"
-,"now": 1798432767500
-,"total": 1
-,"ctime": 1798432767500
+,"now": 1798436481001
+,"total": 0
+,"ctime": 1798436481001
 ,"ptime": 0
 }
