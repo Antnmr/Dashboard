@@ -1,9 +1,10 @@
 {"ac":[
-{"hex":"040133","type":"adsb_icao","flight":"ETH729  ","r":"ET-AUB","t":"A359","alt_baro":39000,"alt_geom":39550,"gs":540.2,"ias":266,"tas":494,"mach":0.852,"wd":341,"ws":55,"oat":-52,"tat":-20,"track":129.97,"track_rate":0.00,"roll":0.00,"mag_heading":122.17,"true_heading":126.73,"baro_rate":0,"geom_rate":-32,"squawk":"5733","emergency":"none","category":"A5","nav_qnh":1013.6,"nav_altitude_mcp":39008,"nav_heading":122.34,"lat":39.738785,"lon":17.164944,"nic":8,"rc":186,"seen_pos":0.176,"version":2,"nic_baro":1,"nac_p":10,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":84819,"seen":0.1,"rssi":-21.5,"dst":53.131,"dir":240.9}
+{"hex":"4d204b","type":"adsb_icao","flight":"WMT826  ","r":"9H-WNX","t":"A21N","alt_baro":35975,"alt_geom":36550,"gs":395.4,"ias":255,"tas":444,"mach":0.772,"wd":349,"ws":61,"oat":-55,"tat":-29,"track":309.97,"track_rate":0.00,"roll":-0.18,"mag_heading":310.25,"true_heading":314.91,"baro_rate":0,"geom_rate":0,"squawk":"2021","emergency":"none","category":"A3","nav_qnh":1012.8,"nav_altitude_mcp":36000,"lat":40.392334,"lon":17.321167,"nic":8,"rc":186,"seen_pos":0.056,"version":2,"nic_baro":1,"nac_p":9,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":3,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":34761,"seen":0.1,"rssi":-13.7,"dst":41.038,"dir":288.9},
+{"hex":"4d2007","type":"adsb_icao","flight":"WMT42UH ","r":"9H-WNK","t":"A21N","alt_baro":38000,"alt_geom":38450,"gs":410.5,"ias":248,"tas":454,"mach":0.784,"wd":343,"ws":67,"oat":-52,"tat":-25,"track":289.49,"track_rate":0.00,"roll":0.18,"mag_heading":291.45,"true_heading":296.28,"baro_rate":64,"geom_rate":64,"squawk":"2070","emergency":"none","category":"A3","nav_qnh":1012.8,"nav_altitude_mcp":38016,"lat":40.061646,"lon":18.983376,"nic":8,"rc":186,"seen_pos":0.413,"version":2,"nic_baro":1,"nac_p":9,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":3,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":32425,"seen":0.1,"rssi":-15.4,"dst":37.779,"dir":100.0}
 ]
 ,"msg": "No error"
-,"now": 1798499301000
-,"total": 1
-,"ctime": 1798499301000
+,"now": 1798501762001
+,"total": 2
+,"ctime": 1798501762001
 ,"ptime": 0
 }
