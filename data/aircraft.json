@@ -1,10 +1,8 @@
 {"ac":[
-{"hex":"acb84d","type":"adsb_icao","flight":"NCR891  ","r":"N919CA","t":"B744","dbFlags":8,"alt_baro":40000,"alt_geom":40550,"gs":416.2,"ias":254,"tas":474,"mach":0.836,"wd":308,"ws":58,"oat":-61,"tat":-32,"track":310.81,"track_rate":0.00,"roll":0.53,"mag_heading":305.86,"true_heading":310.43,"baro_rate":0,"geom_rate":0,"squawk":"3107","emergency":"none","category":"A5","nav_qnh":1013.6,"nav_altitude_mcp":40000,"nav_altitude_fms":40000,"nav_heading":307.27,"lat":39.759705,"lon":17.190021,"nic":8,"rc":186,"seen_pos":0.061,"version":2,"nic_baro":1,"nac_p":9,"nac_v":1,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":39049,"seen":0.0,"rssi":-16.3,"dst":51.506,"dir":241.5},
-{"hex":"4d224c","type":"adsb_icao","flight":"RYR66AK ","r":"9H-QAT","t":"B738","alt_baro":3075,"alt_geom":3525,"gs":203.0,"ias":197,"mach":0.316,"track":142.00,"mag_heading":138.16,"true_heading":142.94,"baro_rate":-640,"geom_rate":-832,"squawk":"1000","category":"A3","nav_qnh":1024.0,"nav_altitude_mcp":2496,"nav_heading":139.22,"lat":40.802850,"lon":17.772695,"nic":8,"rc":186,"seen_pos":0.042,"version":2,"nic_baro":1,"nac_p":8,"nac_v":1,"sil":3,"sil_type":"perhour","gva":1,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":127223,"seen":0.0,"rssi":-8.4,"dst":41.949,"dir":334.4}
 ]
 ,"msg": "No error"
-,"now": 1798576115500
-,"total": 2
-,"ctime": 1798576115500
+,"now": 1798578979001
+,"total": 0
+,"ctime": 1798578979001
 ,"ptime": 0
 }
