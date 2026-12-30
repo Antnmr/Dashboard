@@ -1,8 +1,11 @@
 {"ac":[
+{"hex":"3951c2","type":"adsb_icao","flight":"AFR6743 ","r":"F-GUOC","t":"B77L","alt_baro":34000,"alt_geom":34650,"gs":430.2,"ias":288,"tas":478,"mach":0.828,"wd":337,"ws":52,"oat":-54,"tat":-24,"track":311.14,"roll":-0.18,"mag_heading":309.20,"true_heading":313.88,"baro_rate":0,"geom_rate":0,"squawk":"6621","emergency":"none","category":"A5","nav_qnh":1012.8,"nav_altitude_mcp":34016,"nav_heading":305.16,"lat":40.264939,"lon":17.582557,"nic":8,"rc":186,"seen_pos":0.485,"version":2,"nic_baro":1,"nac_p":9,"nac_v":1,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":34302,"seen":0.3,"rssi":-10.5,"dst":27.511,"dir":281.6},
+{"hex":"4ca90a","type":"adsb_icao","flight":"ITY1620 ","r":"EI-EIE","t":"A320","alt_baro":875,"alt_geom":1300,"gs":167.0,"ias":156,"mach":0.240,"track":316.94,"mag_heading":311.48,"true_heading":316.27,"baro_rate":2048,"geom_rate":2368,"squawk":"1000","category":"A3","nav_qnh":1024.0,"nav_altitude_mcp":4000,"lat":40.689589,"lon":17.908901,"nic":8,"rc":186,"seen_pos":0.485,"version":2,"nic_baro":1,"nac_p":9,"nac_v":1,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":701,"seen":0.2,"rssi":-2.4,"dst":33.232,"dir":338.9},
+{"hex":"89916c","type":"adsb_icao","flight":"CAL075  ","r":"B-18919","t":"A359","alt_baro":43000,"alt_geom":43075,"gs":432.3,"ias":242,"tas":478,"mach":0.852,"wd":325,"ws":62,"oat":-66,"tat":-36,"track":280.53,"track_rate":0.00,"roll":0.18,"mag_heading":280.90,"true_heading":285.72,"baro_rate":0,"geom_rate":32,"squawk":"2317","emergency":"none","category":"A5","nav_qnh":1013.6,"nav_altitude_mcp":43008,"nav_heading":280.55,"lat":40.757601,"lon":18.322386,"nic":0,"rc":0,"seen_pos":0.485,"version":2,"nic_baro":1,"nac_p":0,"nac_v":0,"sil":0,"sil_type":"perhour","gva":0,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":55861,"seen":0.5,"rssi":-18.1,"dst":35.742,"dir":11.0}
 ]
 ,"msg": "No error"
-,"now": 1798604578001
-,"total": 0
-,"ctime": 1798604578001
+,"now": 1798608213000
+,"total": 3
+,"ctime": 1798608213000
 ,"ptime": 0
 }
