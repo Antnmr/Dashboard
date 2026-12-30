@@ -1,10 +1,8 @@
 {"ac":[
-{"hex":"04022a","type":"adsb_icao","flight":"ETH3714 ","r":"ET-BAA","t":"B77L","alt_baro":34000,"alt_geom":34575,"gs":415.1,"ias":289,"tas":480,"mach":0.828,"wd":350,"ws":72,"oat":-52,"tat":-21,"track":321.75,"roll":0.00,"mag_heading":320.98,"true_heading":325.82,"baro_rate":0,"geom_rate":0,"squawk":"5534","emergency":"none","category":"A5","nav_qnh":1012.8,"nav_altitude_mcp":34016,"lat":41.022400,"lon":18.205627,"nic":0,"rc":0,"seen_pos":0.132,"version":2,"nic_baro":1,"nac_p":0,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":36040,"seen":0.0,"rssi":-13.2,"dst":51.018,"dir":1.7},
-{"hex":"717011","type":"adsb_icao","flight":"SVA131  ","alt_baro":32000,"alt_geom":32625,"gs":411.3,"ias":283,"tas":456,"mach":0.780,"wd":360,"ws":64,"oat":-48,"tat":-21,"track":310.66,"track_rate":-0.03,"roll":-0.18,"mag_heading":312.01,"true_heading":316.76,"baro_rate":0,"geom_rate":0,"squawk":"2034","emergency":"none","category":"A3","nav_qnh":1013.6,"nav_altitude_mcp":32000,"nav_heading":0.00,"lat":39.473132,"lon":18.732178,"nic":8,"rc":186,"seen_pos":0.132,"version":2,"nic_baro":1,"nac_p":10,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":21534,"seen":0.1,"rssi":-15.2,"dst":49.386,"dir":148.3}
 ]
 ,"msg": "No error"
-,"now": 1798600931000
-,"total": 2
-,"ctime": 1798600931000
+,"now": 1798604578001
+,"total": 0
+,"ctime": 1798604578001
 ,"ptime": 0
 }
