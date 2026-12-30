@@ -1,9 +1,8 @@
 {"ac":[
-{"hex":"4ca961","type":"adsb_icao","flight":"NOS2243 ","r":"EI-RZC","t":"B38M","alt_baro":38000,"alt_geom":38575,"gs":396.2,"ias":250,"tas":450,"mach":0.792,"wd":346,"ws":74,"oat":-61,"tat":-34,"track":299.15,"track_rate":0.00,"roll":0.00,"mag_heading":301.29,"true_heading":305.97,"baro_rate":0,"geom_rate":0,"squawk":"2077","emergency":"none","category":"A3","nav_qnh":1013.6,"nav_altitude_mcp":38016,"nav_altitude_fms":38000,"nav_heading":300.94,"lat":39.681198,"lon":18.061941,"nic":8,"rc":186,"seen_pos":0.332,"version":2,"nic_baro":1,"nac_p":11,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":33945,"seen":0.1,"rssi":-7.4,"dst":30.050,"dir":189.8}
 ]
 ,"msg": "No error"
-,"now": 1798590038000
-,"total": 1
-,"ctime": 1798590038000
+,"now": 1798594377000
+,"total": 0
+,"ctime": 1798594377000
 ,"ptime": 0
 }
