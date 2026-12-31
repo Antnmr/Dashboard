@@ -1,10 +1,8 @@
 {"ac":[
-{"hex":"4caddd","type":"adsb_icao","flight":"ITY722  ","r":"EI-HOD","t":"A20N","alt_baro":35000,"alt_geom":35625,"gs":464.8,"ias":251,"tas":428,"mach":0.744,"wd":238,"ws":70,"oat":-55,"tat":-31,"track":111.98,"track_rate":-0.03,"roll":0.18,"mag_heading":114.96,"true_heading":119.60,"baro_rate":0,"geom_rate":0,"squawk":"1211","emergency":"none","category":"A3","nav_qnh":1012.8,"nav_altitude_mcp":35008,"lat":39.692825,"lon":17.749966,"nic":8,"rc":186,"seen_pos":0.409,"version":2,"nic_baro":1,"nac_p":11,"nac_v":1,"sil":3,"sil_type":"perhour","gva":2,"sda":3,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":34729,"seen":0.1,"rssi":-8.2,"dst":34.819,"dir":214.1},
-{"hex":"34859a","type":"adsb_icao","flight":"ETD11Y  ","r":"EC-ORP","t":"A332","alt_baro":37000,"alt_geom":37700,"gs":498.2,"ias":263,"tas":462,"mach":0.812,"wd":243,"ws":82,"oat":-60,"tat":-32,"track":122.54,"track_rate":0.00,"roll":0.00,"mag_heading":126.56,"true_heading":131.28,"baro_rate":64,"geom_rate":32,"squawk":"1257","emergency":"none","category":"A5","nav_qnh":1012.8,"nav_altitude_mcp":36992,"lat":39.552246,"lon":18.482228,"nic":8,"rc":186,"seen_pos":0.122,"version":2,"nic_baro":1,"nac_p":9,"nac_v":1,"sil":3,"sil_type":"perhour","gva":2,"sda":3,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":38155,"seen":0.1,"rssi":-10.3,"dst":40.002,"dir":158.9}
 ]
 ,"msg": "No error"
-,"now": 1798754923000
-,"total": 2
-,"ctime": 1798754923000
+,"now": 1798757210500
+,"total": 0
+,"ctime": 1798757210500
 ,"ptime": 0
 }
