@@ -1,9 +1,12 @@
 {"ac":[
-{"hex":"4ca4ef","type":"adsb_icao","flight":"RYR6VY  ","r":"EI-DPK","t":"B738","alt_baro":"ground","gs":1.9,"true_heading":14.06,"category":"A3","lat":40.656537,"lon":17.940424,"nic":8,"rc":186,"seen_pos":45.692,"version":2,"nac_p":8,"nac_v":1,"sil":3,"sil_type":"perhour","sda":2,"mlat":[],"tisb":[],"messages":155,"seen":42.4,"rssi":-26.9,"dst":30.868,"dir":340.0}
+{"hex":"4ca256","type":"adsb_icao","flight":"RYR8GD  ","r":"EI-DHA","t":"B738","alt_baro":37000,"alt_geom":36900,"gs":487.2,"ias":250,"tas":438,"mach":0.772,"wd":298,"ws":51,"oat":-61,"tat":-36,"track":130.59,"track_rate":0.00,"roll":0.18,"mag_heading":127.27,"true_heading":131.99,"baro_rate":64,"geom_rate":32,"squawk":"0264","emergency":"none","category":"A3","nav_qnh":1013.6,"nav_altitude_mcp":36992,"nav_altitude_fms":37008,"nav_heading":127.27,"lat":40.811646,"lon":17.515503,"nic":7,"rc":371,"seen_pos":0.266,"version":2,"nic_baro":1,"nac_p":8,"nac_v":1,"sil":3,"sil_type":"perhour","gva":1,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":50292,"seen":0.1,"rssi":-12.0,"dst":48.616,"dir":322.2},
+{"hex":"4d2289","type":"adsb_icao","flight":"RYR22YC ","r":"9H-QDE","t":"B738","alt_baro":3775,"alt_geom":3850,"gs":191.8,"ias":192,"mach":0.312,"track":142.41,"mag_heading":143.09,"true_heading":147.86,"baro_rate":-1024,"geom_rate":-1056,"squawk":"1000","category":"A3","nav_qnh":1010.4,"nav_altitude_mcp":2496,"nav_heading":132.89,"lat":40.814987,"lon":17.759827,"nic":7,"rc":371,"seen_pos":0.381,"version":2,"nic_baro":1,"nac_p":8,"nac_v":1,"sil":3,"sil_type":"perhour","gva":1,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":99223,"seen":0.3,"rssi":-7.0,"dst":42.860,"dir":334.1},
+{"hex":"4cac8c","type":"adsb_icao","flight":"NOS32MM ","r":"EI-HIL","t":"B738","alt_baro":35025,"alt_geom":35025,"gs":478.7,"ias":260,"tas":436,"mach":0.768,"wd":288,"ws":48,"oat":-61,"tat":-36,"track":135.25,"track_rate":0.03,"roll":-0.35,"mag_heading":133.24,"true_heading":138.03,"baro_rate":64,"geom_rate":96,"squawk":"0274","emergency":"none","category":"A3","nav_qnh":1013.6,"nav_altitude_mcp":35008,"nav_heading":132.89,"lat":40.304648,"lon":18.372886,"nic":8,"rc":186,"seen_pos":0.009,"version":2,"nic_baro":1,"nac_p":9,"nac_v":1,"sil":3,"sil_type":"perhour","gva":2,"sda":2,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":59321,"seen":0.0,"rssi":-19.2,"dst":12.085,"dir":49.5},
+{"hex":"471fa4","type":"adsb_icao","flight":"WZZ10PL ","r":"HA-LZO","t":"A21N","alt_baro":36050,"alt_geom":36025,"gs":423.1,"ias":254,"tas":434,"mach":0.768,"wd":312,"ws":49,"oat":-63,"tat":-38,"track":231.91,"track_rate":0.00,"roll":0.35,"mag_heading":233.44,"true_heading":238.27,"baro_rate":0,"geom_rate":64,"squawk":"5543","emergency":"none","category":"A3","nav_qnh":1012.8,"nav_altitude_mcp":36000,"lat":40.358688,"lon":18.650696,"nic":8,"rc":186,"seen_pos":0.381,"version":2,"nic_baro":1,"nac_p":9,"nac_v":2,"sil":3,"sil_type":"perhour","gva":2,"sda":3,"alert":0,"spi":0,"mlat":[],"tisb":[],"messages":33088,"seen":0.0,"rssi":-13.7,"dst":24.537,"dir":63.0}
 ]
 ,"msg": "No error"
-,"now": 1798866736500
-,"total": 1
-,"ctime": 1798866736500
+,"now": 1798869285501
+,"total": 4
+,"ctime": 1798869285501
 ,"ptime": 0
 }
